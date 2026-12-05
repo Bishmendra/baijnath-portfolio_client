@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: #FAF8F3; color: #16201C; }
+:focus-visible { outline: 3px solid #C88A1E; outline-offset: 3px; }
+
+/* Orbit: ring turns clockwise, each badge turns the opposite way at the same speed, so icons stay upright. */
+@keyframes orbit-ring { to { transform: rotate(360deg); } }
+@keyframes orbit-badge { to { transform: rotate(-360deg); } }
+.orbit-ring { animation: orbit-ring 48s linear infinite; }
+.orbit-badge { animation: orbit-badge 48s linear infinite; }
+
+/* Scroll reveal (applied by <Reveal/>) */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .orbit-ring, .orbit-badge { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
