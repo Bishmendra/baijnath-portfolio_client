@@ -4,7 +4,7 @@
 
 // 1) SET YOUR WHATSAPP NUMBER: country code + number, digits only (no + or spaces).
 //    Example for Nepal: "9779800000000"
-export const WHATSAPP_NUMBER = "+977 9842987909";
+export const WHATSAPP_NUMBER = "+9779842987909";
 
 export const profile = {
   name: "Baijnath Shah",
